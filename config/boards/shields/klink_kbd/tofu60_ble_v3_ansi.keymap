@@ -31,7 +31,7 @@
         };
         layer2 {
             bindings = <
-    &trans       &kp N0      &kp N0           &kp N0         &kp N1              &trans          &trans          &trans       &trans      &trans       &trans      &trans       &trans         &trans      &trans
+    &trans       &kp N0      &kp N0           &kp N0         &kp N2              &trans          &trans          &trans       &trans      &trans       &trans      &trans       &trans         &trans      &trans
     &trans       &trans      &trans           &trans         &trans              &trans          &trans          &trans       &trans      &trans       &trans      &trans       &trans         &trans
     &trans       &trans      &trans           &trans         &trans              &trans          &trans          &trans       &trans      &trans       &trans      &trans       &trans
     &trans       &trans      &trans           &trans         &trans              &trans          &trans          &trans       &trans      &trans       &trans      &trans       &trans         &trans
